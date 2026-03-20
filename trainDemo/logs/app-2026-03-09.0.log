@@ -1,0 +1,1298 @@
+2026-03-09 10:26:44.665 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 9468 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 10:26:44.668 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 10:26:45.488 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 10:26:45.489 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 10:26:45.489 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 10:26:45.864 [main] WARN  o.s.b.t.a.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration[100] - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-03-09 10:26:46.001 [main] WARN  o.s.b.s.autoconfigure.UserDetailsServiceAutoConfiguration[83] - 
+
+Using generated security password: 1f3eba23-14aa-473b-95c9-67fce85c7755
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-03-09 10:26:46.261 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 10:26:46.291 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.952 seconds (process running for 2.478)
+2026-03-09 10:32:35.517 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 56072 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 10:32:35.520 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 10:32:36.307 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 10:32:36.310 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 10:32:36.310 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 10:32:36.770 [main] WARN  o.s.b.s.autoconfigure.UserDetailsServiceAutoConfiguration[83] - 
+
+Using generated security password: 7fb39243-e540-415e-be83-6f0f12d1166e
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-03-09 10:32:37.017 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 10:32:37.045 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.842 seconds (process running for 2.392)
+2026-03-09 10:33:19.295 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 10:49:36.091 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 16744 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 10:49:36.094 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 10:49:36.969 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 10:49:36.971 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 10:49:36.971 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 10:49:37.183 [main] WARN  o.s.b.s.autoconfigure.UserDetailsServiceAutoConfiguration[83] - 
+
+Using generated security password: 30593a83-6e8a-4701-8069-dc705b96b3c5
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-03-09 10:49:37.698 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 10:49:37.724 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.954 seconds (process running for 2.466)
+2026-03-09 10:49:54.588 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 10:51:24.971 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 50316 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 10:51:24.973 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 10:51:25.827 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 10:51:25.830 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 10:51:25.830 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 10:51:26.571 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 10:51:26.594 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.951 seconds (process running for 2.481)
+2026-03-09 10:53:27.869 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 42756 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 10:53:27.871 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 10:53:28.690 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 10:53:28.692 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 10:53:28.692 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 10:53:29.378 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 10:53:29.401 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.86 seconds (process running for 2.401)
+2026-03-09 11:17:57.071 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 41536 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 11:17:57.074 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 11:17:57.906 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 11:17:57.908 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 11:17:57.908 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 11:17:58.664 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 11:17:58.690 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.943 seconds (process running for 2.461)
+2026-03-09 11:18:29.252 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 11:25:06.076 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 7472 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 11:25:06.078 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 11:25:06.904 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 11:25:06.905 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 11:25:06.905 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 11:25:07.653 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 11:25:07.680 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.926 seconds (process running for 2.456)
+2026-03-09 11:25:11.944 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 11:26:25.210 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 47012 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 11:26:25.213 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 11:26:26.037 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 11:26:26.038 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 11:26:26.039 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 11:26:26.828 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 11:26:26.852 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.972 seconds (process running for 2.515)
+2026-03-09 11:26:30.611 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 11:29:02.797 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 12696 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 11:29:02.799 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 11:29:03.637 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 11:29:03.639 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 11:29:03.639 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 11:29:04.435 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 11:29:04.459 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.981 seconds (process running for 2.495)
+2026-03-09 11:29:06.807 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 13:42:02.555 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 53804 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 13:42:02.557 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 13:42:03.391 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 13:42:03.393 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 13:42:03.393 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 13:42:04.156 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 13:42:04.181 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.946 seconds (process running for 2.462)
+2026-03-09 13:42:10.331 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 13:42:56.851 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 11312 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 13:42:56.854 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 13:42:57.665 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 13:42:57.673 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 13:42:57.674 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 13:42:58.447 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 13:42:58.472 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.946 seconds (process running for 2.463)
+2026-03-09 13:43:04.108 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 14:22:28.269 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 44556 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 14:22:28.273 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 14:22:29.124 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 14:22:29.125 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 14:22:29.125 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 14:22:29.918 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 14:22:29.939 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.997 seconds (process running for 2.519)
+2026-03-09 14:22:34.403 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 14:38:02.554 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 26220 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 14:38:02.558 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 14:38:03.463 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 14:38:03.464 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 14:38:03.464 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 14:38:04.165 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 14:38:04.188 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.952 seconds (process running for 2.466)
+2026-03-09 14:38:08.635 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 14:38:08.714 [http-nio-8080-exec-1] WARN  o.s.web.servlet.mvc.support.DefaultHandlerExceptionResolver[248] - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public java.util.Map<java.lang.String, java.lang.Object> com.example.trainDemo.controller.UserController.register(com.example.trainDemo.pojo.User)]
+2026-03-09 14:40:46.413 [http-nio-8080-exec-4] ERROR o.a.c.c.C.[Tomcat].[localhost].[/].[dispatcherServlet][170] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.mybatis.spring.MyBatisSystemException: 
+### Error querying database.  Cause: org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'username' in 'class com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper'
+### Cause: org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'username' in 'class com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper'] with root cause
+org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'username' in 'class com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper'
+	at org.apache.ibatis.reflection.Reflector.getGetInvoker(Reflector.java:385)
+	at org.apache.ibatis.reflection.MetaClass.getGetInvoker(MetaClass.java:160)
+	at org.apache.ibatis.reflection.wrapper.BeanWrapper.getBeanProperty(BeanWrapper.java:156)
+	at org.apache.ibatis.reflection.wrapper.BeanWrapper.get(BeanWrapper.java:50)
+	at org.apache.ibatis.reflection.MetaObject.getValue(MetaObject.java:115)
+	at org.apache.ibatis.executor.BaseExecutor.createCacheKey(BaseExecutor.java:225)
+	at org.apache.ibatis.executor.CachingExecutor.createCacheKey(CachingExecutor.java:149)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:89)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectOne(DefaultSqlSession.java:75)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:348)
+	at jdk.proxy2/jdk.proxy2.$Proxy69.selectOne(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectOne(SqlSessionTemplate.java:169)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:87)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy71.selectOne(Unknown Source)
+	at com.example.trainDemo.service.impl.UserServiceImpl.register(UserServiceImpl.java:38)
+	at com.example.trainDemo.controller.UserController.register(UserController.java:26)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:371)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-09 14:43:04.230 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 6636 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 14:43:04.234 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 14:43:04.969 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 14:43:04.971 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 14:43:04.971 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 14:43:05.451 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 14:43:05.475 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.559 seconds (process running for 2.066)
+2026-03-09 14:43:08.789 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 14:43:08.966 [http-nio-8080-exec-1] ERROR o.a.c.c.C.[Tomcat].[localhost].[/].[dispatcherServlet][170] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.mybatis.spring.MyBatisSystemException: 
+### Error querying database.  Cause: org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'username' in 'class com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper'
+### Cause: org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'username' in 'class com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper'] with root cause
+org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'username' in 'class com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper'
+	at org.apache.ibatis.reflection.Reflector.getGetInvoker(Reflector.java:385)
+	at org.apache.ibatis.reflection.MetaClass.getGetInvoker(MetaClass.java:160)
+	at org.apache.ibatis.reflection.wrapper.BeanWrapper.getBeanProperty(BeanWrapper.java:156)
+	at org.apache.ibatis.reflection.wrapper.BeanWrapper.get(BeanWrapper.java:50)
+	at org.apache.ibatis.reflection.MetaObject.getValue(MetaObject.java:115)
+	at org.apache.ibatis.executor.BaseExecutor.createCacheKey(BaseExecutor.java:225)
+	at org.apache.ibatis.executor.CachingExecutor.createCacheKey(CachingExecutor.java:149)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:89)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectOne(DefaultSqlSession.java:75)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:348)
+	at jdk.proxy2/jdk.proxy2.$Proxy67.selectOne(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectOne(SqlSessionTemplate.java:169)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:87)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy69.selectOne(Unknown Source)
+	at com.example.trainDemo.service.impl.UserServiceImpl.register(UserServiceImpl.java:38)
+	at com.example.trainDemo.controller.UserController.register(UserController.java:26)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-09 14:46:18.885 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 49532 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 14:46:18.887 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 14:46:19.633 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 14:46:19.634 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 14:46:19.634 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 14:46:20.105 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 14:46:20.128 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.564 seconds (process running for 2.067)
+2026-03-09 14:46:23.026 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 14:46:23.177 [http-nio-8080-exec-1] ERROR o.a.c.c.C.[Tomcat].[localhost].[/].[dispatcherServlet][170] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.mybatis.spring.MyBatisSystemException: 
+### Error querying database.  Cause: org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'username' in 'class com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper'
+### Cause: org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'username' in 'class com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper'] with root cause
+org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'username' in 'class com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper'
+	at org.apache.ibatis.reflection.Reflector.getGetInvoker(Reflector.java:385)
+	at org.apache.ibatis.reflection.MetaClass.getGetInvoker(MetaClass.java:160)
+	at org.apache.ibatis.reflection.wrapper.BeanWrapper.getBeanProperty(BeanWrapper.java:156)
+	at org.apache.ibatis.reflection.wrapper.BeanWrapper.get(BeanWrapper.java:50)
+	at org.apache.ibatis.reflection.MetaObject.getValue(MetaObject.java:115)
+	at org.apache.ibatis.executor.BaseExecutor.createCacheKey(BaseExecutor.java:225)
+	at org.apache.ibatis.executor.CachingExecutor.createCacheKey(CachingExecutor.java:149)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:89)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectOne(DefaultSqlSession.java:75)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:348)
+	at jdk.proxy2/jdk.proxy2.$Proxy67.selectOne(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectOne(SqlSessionTemplate.java:169)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:87)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy69.selectOne(Unknown Source)
+	at com.example.trainDemo.service.impl.UserServiceImpl.register(UserServiceImpl.java:42)
+	at com.example.trainDemo.controller.UserController.register(UserController.java:26)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-09 15:06:38.188 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 32280 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 15:06:38.191 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 15:06:38.959 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 15:06:38.960 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 15:06:38.960 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 15:06:39.433 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 15:06:39.465 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.602 seconds (process running for 2.132)
+2026-03-09 15:06:45.193 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 15:06:45.349 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource[109] - HikariPool-1 - Starting...
+2026-03-09 15:06:45.619 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool[580] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@47de087a
+2026-03-09 15:06:45.619 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource[122] - HikariPool-1 - Start completed.
+2026-03-09 15:06:45.641 [http-nio-8080-exec-1] DEBUG com.example.trainDemo.mapper.UserMapper.selectOne[?] - ==>  Preparing: select * from user where username = ?
+2026-03-09 15:06:45.685 [http-nio-8080-exec-1] DEBUG com.example.trainDemo.mapper.UserMapper.selectOne[?] - ==> Parameters: 宋江(String)
+2026-03-09 15:06:45.733 [http-nio-8080-exec-1] DEBUG com.example.trainDemo.mapper.UserMapper.selectOne[?] - <==      Total: 1
+2026-03-09 15:27:14.403 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[349] - HikariPool-1 - Shutdown initiated...
+2026-03-09 15:27:14.408 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[351] - HikariPool-1 - Shutdown completed.
+2026-03-09 15:27:20.989 [main] INFO  com.example.trainDemo.TrainDemoApplication[54] - Starting TrainDemoApplication using Java 21.0.6 with PID 52080 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 15:27:20.991 [main] INFO  com.example.trainDemo.TrainDemoApplication[652] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 15:27:21.739 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 15:27:21.741 [main] INFO  org.apache.catalina.core.StandardService[168] - Starting service [Tomcat]
+2026-03-09 15:27:21.741 [main] INFO  org.apache.catalina.core.StandardEngine[168] - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09 15:27:22.238 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[168] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 15:27:22.265 [main] INFO  com.example.trainDemo.TrainDemoApplication[60] - Started TrainDemoApplication in 1.602 seconds (process running for 2.109)
+2026-03-09 15:27:24.793 [http-nio-8080-exec-2] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 15:27:24.964 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource[109] - HikariPool-1 - Starting...
+2026-03-09 15:27:25.188 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool[580] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4e5b2907
+2026-03-09 15:27:25.189 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource[122] - HikariPool-1 - Start completed.
+2026-03-09 15:27:25.201 [http-nio-8080-exec-2] DEBUG com.example.trainDemo.mapper.UserMapper.selectOne[?] - ==>  Preparing: select * from user where username = ?
+2026-03-09 15:27:25.238 [http-nio-8080-exec-2] DEBUG com.example.trainDemo.mapper.UserMapper.selectOne[?] - ==> Parameters: 宋江(String)
+2026-03-09 15:27:25.280 [http-nio-8080-exec-2] DEBUG com.example.trainDemo.mapper.UserMapper.selectOne[?] - <==      Total: 1
+2026-03-09 16:05:27.355 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[349] - HikariPool-1 - Shutdown initiated...
+2026-03-09 16:05:27.362 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[351] - HikariPool-1 - Shutdown completed.
+2026-03-09 16:50:37.376 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 55616 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 16:50:37.378 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 16:50:37.910 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.support.BeanDefinitionOverrideException: Invalid bean definition with name 'hikariPoolDataSourceMetadataProvider' defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]: Cannot register bean definition [Root bean: class [null]; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration; factoryMethodName=hikariPoolDataSourceMetadataProvider; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]] for bean 'hikariPoolDataSourceMetadataProvider' since there is already [Root bean: class [null]; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=org.springframework.boot.autoconfigure.jdbc.metadata.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration; factoryMethodName=hikariPoolDataSourceMetadataProvider; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [org/springframework/boot/autoconfigure/jdbc/metadata/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]] bound.
+2026-03-09 16:50:37.936 [main] ERROR o.s.boot.diagnostics.LoggingFailureAnalysisReporter[40] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The bean 'hikariPoolDataSourceMetadataProvider', defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class], could not be registered. A bean with that name has already been defined in class path resource [org/springframework/boot/autoconfigure/jdbc/metadata/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class] and overriding is disabled.
+
+Action:
+
+Consider renaming one of the beans or enabling overriding by setting spring.main.allow-bean-definition-overriding=true
+
+2026-03-09 16:50:56.852 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 29044 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 16:50:56.854 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 16:50:57.302 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.support.BeanDefinitionOverrideException: Invalid bean definition with name 'hikariPoolDataSourceMetadataProvider' defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]: Cannot register bean definition [Root bean: class [null]; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration; factoryMethodName=hikariPoolDataSourceMetadataProvider; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]] for bean 'hikariPoolDataSourceMetadataProvider' since there is already [Root bean: class [null]; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=org.springframework.boot.autoconfigure.jdbc.metadata.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration; factoryMethodName=hikariPoolDataSourceMetadataProvider; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [org/springframework/boot/autoconfigure/jdbc/metadata/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]] bound.
+2026-03-09 16:50:57.324 [main] ERROR o.s.boot.diagnostics.LoggingFailureAnalysisReporter[40] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The bean 'hikariPoolDataSourceMetadataProvider', defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class], could not be registered. A bean with that name has already been defined in class path resource [org/springframework/boot/autoconfigure/jdbc/metadata/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class] and overriding is disabled.
+
+Action:
+
+Consider renaming one of the beans or enabling overriding by setting spring.main.allow-bean-definition-overriding=true
+
+2026-03-09 16:52:29.843 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 57916 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 16:52:29.846 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 16:52:30.360 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.support.BeanDefinitionOverrideException: Invalid bean definition with name 'hikariPoolDataSourceMetadataProvider' defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]: Cannot register bean definition [Root bean: class [null]; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration; factoryMethodName=hikariPoolDataSourceMetadataProvider; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]] for bean 'hikariPoolDataSourceMetadataProvider' since there is already [Root bean: class [null]; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=org.springframework.boot.autoconfigure.jdbc.metadata.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration; factoryMethodName=hikariPoolDataSourceMetadataProvider; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [org/springframework/boot/autoconfigure/jdbc/metadata/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]] bound.
+2026-03-09 16:52:30.383 [main] ERROR o.s.boot.diagnostics.LoggingFailureAnalysisReporter[40] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The bean 'hikariPoolDataSourceMetadataProvider', defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class], could not be registered. A bean with that name has already been defined in class path resource [org/springframework/boot/autoconfigure/jdbc/metadata/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class] and overriding is disabled.
+
+Action:
+
+Consider renaming one of the beans or enabling overriding by setting spring.main.allow-bean-definition-overriding=true
+
+2026-03-09 16:53:51.227 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 49996 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 16:53:51.228 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 16:53:51.693 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.support.BeanDefinitionOverrideException: Invalid bean definition with name 'hikariPoolDataSourceMetadataProvider' defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]: Cannot register bean definition [Root bean: class [null]; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration; factoryMethodName=hikariPoolDataSourceMetadataProvider; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]] for bean 'hikariPoolDataSourceMetadataProvider' since there is already [Root bean: class [null]; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=org.springframework.boot.autoconfigure.jdbc.metadata.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration; factoryMethodName=hikariPoolDataSourceMetadataProvider; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [org/springframework/boot/autoconfigure/jdbc/metadata/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]] bound.
+2026-03-09 16:53:51.714 [main] ERROR o.s.boot.diagnostics.LoggingFailureAnalysisReporter[40] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The bean 'hikariPoolDataSourceMetadataProvider', defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class], could not be registered. A bean with that name has already been defined in class path resource [org/springframework/boot/autoconfigure/jdbc/metadata/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class] and overriding is disabled.
+
+Action:
+
+Consider renaming one of the beans or enabling overriding by setting spring.main.allow-bean-definition-overriding=true
+
+2026-03-09 16:57:32.284 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 28268 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 16:57:32.286 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 16:57:32.876 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 16:57:32.897 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getType(AbstractBeanFactory.java:743)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAnnotationOnBean(DefaultListableBeanFactory.java:735)
+	at org.springframework.boot.sql.init.dependency.AnnotationDependsOnDatabaseInitializationDetector.detect(AnnotationDependsOnDatabaseInitializationDetector.java:36)
+	at org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor.detectDependsOnInitializationBeanNames(DatabaseInitializationDependencyConfigurer.java:152)
+	at org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor.postProcessBeanFactory(DatabaseInitializationDependencyConfigurer.java:115)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:363)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:197)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:789)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:607)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+2026-03-09 16:59:53.588 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 48632 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 16:59:53.589 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 16:59:54.140 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 16:59:54.164 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getType(AbstractBeanFactory.java:743)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAnnotationOnBean(DefaultListableBeanFactory.java:735)
+	at org.springframework.boot.sql.init.dependency.AnnotationDependsOnDatabaseInitializationDetector.detect(AnnotationDependsOnDatabaseInitializationDetector.java:36)
+	at org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor.detectDependsOnInitializationBeanNames(DatabaseInitializationDependencyConfigurer.java:152)
+	at org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor.postProcessBeanFactory(DatabaseInitializationDependencyConfigurer.java:115)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:363)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:197)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:789)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:607)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+2026-03-09 17:01:05.430 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 44984 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:01:05.432 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:01:06.044 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 17:01:06.066 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getType(AbstractBeanFactory.java:743)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAnnotationOnBean(DefaultListableBeanFactory.java:735)
+	at org.springframework.boot.sql.init.dependency.AnnotationDependsOnDatabaseInitializationDetector.detect(AnnotationDependsOnDatabaseInitializationDetector.java:36)
+	at org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor.detectDependsOnInitializationBeanNames(DatabaseInitializationDependencyConfigurer.java:152)
+	at org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor.postProcessBeanFactory(DatabaseInitializationDependencyConfigurer.java:115)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:363)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:197)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:789)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:607)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+2026-03-09 17:05:04.432 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 58104 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:05:04.433 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:05:05.007 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 17:05:05.035 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getType(AbstractBeanFactory.java:743)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAnnotationOnBean(DefaultListableBeanFactory.java:735)
+	at org.springframework.boot.sql.init.dependency.AnnotationDependsOnDatabaseInitializationDetector.detect(AnnotationDependsOnDatabaseInitializationDetector.java:36)
+	at org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor.detectDependsOnInitializationBeanNames(DatabaseInitializationDependencyConfigurer.java:152)
+	at org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor.postProcessBeanFactory(DatabaseInitializationDependencyConfigurer.java:115)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:363)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:197)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:789)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:607)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+2026-03-09 17:07:01.572 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 19156 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:07:01.573 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:07:02.133 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 17:07:02.156 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:542)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:265)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:806)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:609)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+Caused by: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:663)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:575)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:534)
+	at org.springframework.beans.factory.BeanFactoryUtils.beanNamesForTypeIncludingAncestors(BeanFactoryUtils.java:260)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1637)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1397)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782)
+	... 19 common frames omitted
+2026-03-09 17:08:02.467 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 46248 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:08:02.468 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:08:03.057 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+2026-03-09 17:08:03.077 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.context.ApplicationContextException: Unable to start web server
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:165)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:619)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:17)
+Caused by: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:663)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:575)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:534)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:528)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.getWebServerFactory(ServletWebServerApplicationContext.java:214)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.createWebServer(ServletWebServerApplicationContext.java:186)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:162)
+	... 8 common frames omitted
+2026-03-09 17:09:33.395 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 52708 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:09:33.396 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:09:33.978 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 17:09:33.999 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:542)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:265)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:806)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:609)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+Caused by: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:663)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:575)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:534)
+	at org.springframework.beans.factory.BeanFactoryUtils.beanNamesForTypeIncludingAncestors(BeanFactoryUtils.java:260)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1637)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1397)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782)
+	... 19 common frames omitted
+2026-03-09 17:10:01.355 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 31904 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:10:01.358 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:10:02.827 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 17:10:02.854 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:542)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:265)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:806)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:609)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+Caused by: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:663)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:575)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:534)
+	at org.springframework.beans.factory.BeanFactoryUtils.beanNamesForTypeIncludingAncestors(BeanFactoryUtils.java:260)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1637)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1397)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782)
+	... 19 common frames omitted
+2026-03-09 17:12:03.115 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 54908 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:12:03.115 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:12:03.717 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 17:12:03.738 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:542)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:265)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:806)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:609)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+Caused by: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:663)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:575)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:534)
+	at org.springframework.beans.factory.BeanFactoryUtils.beanNamesForTypeIncludingAncestors(BeanFactoryUtils.java:260)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1637)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1397)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782)
+	... 19 common frames omitted
+2026-03-09 17:14:21.977 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 32744 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:14:21.978 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:14:22.571 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 17:14:22.593 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:542)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:265)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:806)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:609)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+Caused by: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:663)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:575)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:534)
+	at org.springframework.beans.factory.BeanFactoryUtils.beanNamesForTypeIncludingAncestors(BeanFactoryUtils.java:260)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1637)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1397)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782)
+	... 19 common frames omitted
+2026-03-09 17:15:10.694 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 25456 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:15:10.696 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:15:11.287 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 17:15:11.312 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:542)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:265)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:806)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:609)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+Caused by: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:663)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:575)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:534)
+	at org.springframework.beans.factory.BeanFactoryUtils.beanNamesForTypeIncludingAncestors(BeanFactoryUtils.java:260)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1637)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1397)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782)
+	... 19 common frames omitted
+2026-03-09 17:24:56.178 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 47028 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:24:56.180 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:24:56.790 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 17:24:56.813 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:542)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:265)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:806)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:609)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+Caused by: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:663)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:575)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:534)
+	at org.springframework.beans.factory.BeanFactoryUtils.beanNamesForTypeIncludingAncestors(BeanFactoryUtils.java:260)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1637)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1397)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782)
+	... 19 common frames omitted
+2026-03-09 17:26:11.093 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 57104 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:26:11.094 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:26:11.675 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 17:26:11.696 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:542)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:265)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:806)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:609)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+Caused by: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:663)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:575)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:534)
+	at org.springframework.beans.factory.BeanFactoryUtils.beanNamesForTypeIncludingAncestors(BeanFactoryUtils.java:260)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1637)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1397)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782)
+	... 19 common frames omitted
+2026-03-09 17:26:42.599 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 53344 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:26:42.602 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:26:43.165 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 17:26:43.186 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:542)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:265)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:806)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:609)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+Caused by: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:663)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:575)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:534)
+	at org.springframework.beans.factory.BeanFactoryUtils.beanNamesForTypeIncludingAncestors(BeanFactoryUtils.java:260)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1637)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1397)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782)
+	... 19 common frames omitted
+2026-03-09 17:33:42.733 [main] INFO  com.example.trainDemo.TrainDemoApplicationTests[50] - Starting TrainDemoApplicationTests using Java 21.0.6 with PID 55516 (started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:33:42.737 [main] INFO  com.example.trainDemo.TrainDemoApplicationTests[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:33:43.332 [main] WARN  o.s.web.context.support.GenericWebApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 17:33:43.358 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:542)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:265)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:806)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:609)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$3(SpringBootContextLoader.java:137)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1463)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:553)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:137)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:108)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:225)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:152)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:191)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:130)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:163)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$10(ClassBasedTestDescriptor.java:378)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:383)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$11(ClassBasedTestDescriptor.java:378)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.StreamSpliterators$WrappingSpliterator.forEachRemaining(StreamSpliterators.java:310)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:735)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:377)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$6(ClassBasedTestDescriptor.java:290)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:289)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$4(ClassBasedTestDescriptor.java:279)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$5(ClassBasedTestDescriptor.java:278)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:31)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$0(TestMethodTestDescriptor.java:106)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:105)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$2(NodeTestTask.java:123)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:123)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:663)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:575)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:534)
+	at org.springframework.beans.factory.BeanFactoryUtils.beanNamesForTypeIncludingAncestors(BeanFactoryUtils.java:260)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1637)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1397)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782)
+	... 97 common frames omitted
+2026-03-09 17:33:43.366 [main] WARN  org.springframework.test.context.TestContextManager[272] - Caught exception while allowing TestExecutionListener [org.springframework.test.context.web.ServletTestExecutionListener] to prepare test instance [com.example.trainDemo.TrainDemoApplicationTests@3a3ed300]
+java.lang.IllegalStateException: Failed to load ApplicationContext for [WebMergedContextConfiguration@69d3cf7e testClass = com.example.trainDemo.TrainDemoApplicationTests, locations = [], classes = [com.example.trainDemo.TrainDemoApplication], contextInitializerClasses = [], activeProfiles = [], propertySourceDescriptors = [], propertySourceProperties = ["org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@1c32386d, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@74c79fa2, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@0, org.springframework.boot.test.web.client.TestRestTemplateContextCustomizer@66fdec9, org.springframework.boot.test.web.reactor.netty.DisableReactorResourceFactoryGlobalResourcesContextCustomizerFactory$DisableReactorResourceFactoryGlobalResourcesContextCustomizerCustomizer@7b84fcf8, org.springframework.boot.test.autoconfigure.actuate.observability.ObservabilityContextCustomizerFactory$DisableObservabilityContextCustomizer@1f, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@0, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizer@56113384, org.springframework.boot.test.context.SpringBootTestAnnotation@cdf56f7a], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:180)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:191)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:130)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:163)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$10(ClassBasedTestDescriptor.java:378)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:383)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$11(ClassBasedTestDescriptor.java:378)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.StreamSpliterators$WrappingSpliterator.forEachRemaining(StreamSpliterators.java:310)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:735)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:377)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$6(ClassBasedTestDescriptor.java:290)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:289)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$4(ClassBasedTestDescriptor.java:279)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$5(ClassBasedTestDescriptor.java:278)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:31)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$0(TestMethodTestDescriptor.java:106)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:105)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$2(NodeTestTask.java:123)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:123)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:542)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:265)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:806)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:609)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$3(SpringBootContextLoader.java:137)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1463)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:553)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:137)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:108)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:225)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:152)
+	... 73 common frames omitted
+Caused by: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:663)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:575)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:534)
+	at org.springframework.beans.factory.BeanFactoryUtils.beanNamesForTypeIncludingAncestors(BeanFactoryUtils.java:260)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1637)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1397)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782)
+	... 97 common frames omitted
+2026-03-09 17:35:29.087 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 41320 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:35:29.088 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:35:29.697 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 17:35:29.720 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:542)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:265)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:806)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:609)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+Caused by: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:663)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:575)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:534)
+	at org.springframework.beans.factory.BeanFactoryUtils.beanNamesForTypeIncludingAncestors(BeanFactoryUtils.java:260)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1637)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1397)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782)
+	... 19 common frames omitted
+2026-03-09 17:35:48.883 [main] INFO  com.example.trainDemo.TrainDemoApplicationTests[50] - Starting TrainDemoApplicationTests using Java 21.0.6 with PID 49068 (started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:35:48.884 [main] INFO  com.example.trainDemo.TrainDemoApplicationTests[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:35:50.335 [main] INFO  com.example.trainDemo.TrainDemoApplicationTests[56] - Started TrainDemoApplicationTests in 1.665 seconds (process running for 2.456)
+2026-03-09 17:36:05.831 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 57104 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:36:05.833 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:36:06.414 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext[633] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2026-03-09 17:36:06.435 [main] ERROR org.springframework.boot.SpringApplication[859] - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'persistenceExceptionTranslationPostProcessor' defined in class path resource [org/springframework/boot/autoconfigure/dao/PersistenceExceptionTranslationAutoConfiguration.class]: Unsatisfied dependency expressed through method 'persistenceExceptionTranslationPostProcessor' parameter 0: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:542)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:265)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:806)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:609)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.example.trainDemo.TrainDemoApplication.main(TrainDemoApplication.java:10)
+Caused by: org.springframework.beans.factory.BeanDefinitionStoreException: Invalid bean definition with name 'orderInfoMapper' defined in file [D:\springboot\trainDemo\target\classes\com\example\trainDemo\mapper\OrderInfoMapper.class]: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:857)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:663)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:575)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:534)
+	at org.springframework.beans.factory.BeanFactoryUtils.beanNamesForTypeIncludingAncestors(BeanFactoryUtils.java:260)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1637)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1397)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782)
+	... 19 common frames omitted
+2026-03-09 17:36:52.158 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 10300 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 17:36:52.159 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 17:36:52.992 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 17:36:52.993 [main] INFO  org.apache.catalina.core.StandardService[173] - Starting service [Tomcat]
+2026-03-09 17:36:52.995 [main] INFO  org.apache.catalina.core.StandardEngine[173] - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-09 17:36:53.050 [main] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring embedded WebApplicationContext
+2026-03-09 17:36:53.697 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 17:36:53.718 [main] INFO  com.example.trainDemo.TrainDemoApplication[56] - Started TrainDemoApplication in 1.887 seconds (process running for 2.341)
+2026-03-09 18:16:59.979 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 33320 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 18:16:59.984 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 18:17:00.971 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 18:17:00.971 [main] INFO  org.apache.catalina.core.StandardService[173] - Starting service [Tomcat]
+2026-03-09 18:17:00.971 [main] INFO  org.apache.catalina.core.StandardEngine[173] - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-09 18:17:01.026 [main] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring embedded WebApplicationContext
+2026-03-09 18:17:01.799 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 18:17:01.838 [main] INFO  com.example.trainDemo.TrainDemoApplication[56] - Started TrainDemoApplication in 2.206 seconds (process running for 2.753)
+2026-03-09 22:48:16.981 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 17576 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 22:48:16.984 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 22:48:17.985 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 22:48:17.987 [main] INFO  org.apache.catalina.core.StandardService[173] - Starting service [Tomcat]
+2026-03-09 22:48:17.987 [main] INFO  org.apache.catalina.core.StandardEngine[173] - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-09 22:48:18.048 [main] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring embedded WebApplicationContext
+2026-03-09 22:48:18.656 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 22:48:18.683 [main] INFO  com.example.trainDemo.TrainDemoApplication[56] - Started TrainDemoApplication in 2.078 seconds (process running for 2.716)
+2026-03-09 22:56:15.644 [http-nio-8080-exec-2] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 22:59:48.120 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 62852 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 22:59:48.122 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 22:59:49.043 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 22:59:49.044 [main] INFO  org.apache.catalina.core.StandardService[173] - Starting service [Tomcat]
+2026-03-09 22:59:49.044 [main] INFO  org.apache.catalina.core.StandardEngine[173] - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-09 22:59:49.103 [main] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring embedded WebApplicationContext
+2026-03-09 22:59:49.724 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 22:59:49.748 [main] INFO  com.example.trainDemo.TrainDemoApplication[56] - Started TrainDemoApplication in 1.977 seconds (process running for 2.513)
+2026-03-09 22:59:52.039 [http-nio-8080-exec-2] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 22:59:52.098 [http-nio-8080-exec-2] WARN  o.s.web.servlet.mvc.support.DefaultHandlerExceptionResolver[247] - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public java.util.Map<java.lang.String, java.lang.Object> com.example.trainDemo.controller.TrainController.getTrainDetail(java.lang.Integer)]
+2026-03-09 23:02:26.966 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 55024 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 23:02:26.968 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 23:02:27.837 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 23:02:27.838 [main] INFO  org.apache.catalina.core.StandardService[173] - Starting service [Tomcat]
+2026-03-09 23:02:27.839 [main] INFO  org.apache.catalina.core.StandardEngine[173] - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-09 23:02:27.884 [main] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring embedded WebApplicationContext
+2026-03-09 23:02:28.483 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 23:02:28.507 [main] INFO  com.example.trainDemo.TrainDemoApplication[56] - Started TrainDemoApplication in 1.879 seconds (process running for 2.38)
+2026-03-09 23:02:31.275 [http-nio-8080-exec-3] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 23:02:31.337 [http-nio-8080-exec-3] WARN  o.s.web.servlet.mvc.support.DefaultHandlerExceptionResolver[247] - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public java.util.Map<java.lang.String, java.lang.Object> com.example.trainDemo.controller.TrainController.getTrainDetail(java.lang.String)]
+2026-03-09 23:03:42.748 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 43456 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-09 23:03:42.750 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-09 23:03:43.617 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-09 23:03:43.619 [main] INFO  org.apache.catalina.core.StandardService[173] - Starting service [Tomcat]
+2026-03-09 23:03:43.619 [main] INFO  org.apache.catalina.core.StandardEngine[173] - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-09 23:03:43.669 [main] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring embedded WebApplicationContext
+2026-03-09 23:03:44.271 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-09 23:03:44.305 [main] INFO  com.example.trainDemo.TrainDemoApplication[56] - Started TrainDemoApplication in 1.896 seconds (process running for 2.392)
+2026-03-09 23:03:46.691 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-09 23:03:46.778 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource[110] - HikariPool-1 - Starting...
+2026-03-09 23:03:47.019 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool[565] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4302e1ba
+2026-03-09 23:03:47.021 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource[123] - HikariPool-1 - Start completed.
+2026-03-09 23:04:24.360 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[350] - HikariPool-1 - Shutdown initiated...
+2026-03-09 23:04:24.368 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[352] - HikariPool-1 - Shutdown completed.

@@ -1,0 +1,60 @@
+server:
+  port: 8080
+
+spring:
+
+  main:
+    allow-bean-definition-overriding: true
+  
+
+  sql:
+    init:
+      mode: never
+
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/javaDemo?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    password: Ltk20051105
+
+
+  thymeleaf:
+    check-template-location: true
+    prefix: classpath:/templates/
+    suffix: .html
+    mode: HTML
+    encoding: UTF-8
+    cache: false
+
+
+  security:
+    user:
+      name: ""
+      password: ""
+
+
+mybatis-plus:
+  mapper-locations: classpath:mapper/*.xml
+  
+
+  type-aliases-package: com.example.trainDemo.pojo
+  
+  configuration:
+
+    map-underscore-to-camel-case: true
+
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+
+  global-config:
+    db-config:
+
+      id-type: auto
+
+
+logging:
+  level:
+    com.example.trainDemo.mapper: debug
+    com.example.trainDemo.service: info
+    com.example.trainDemo.controller: info

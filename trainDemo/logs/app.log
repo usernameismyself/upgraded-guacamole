@@ -1,0 +1,119 @@
+2026-03-20 08:35:10.307 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 35684 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-20 08:35:10.310 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-20 08:35:11.928 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-20 08:35:11.929 [main] INFO  org.apache.catalina.core.StandardService[173] - Starting service [Tomcat]
+2026-03-20 08:35:11.930 [main] INFO  org.apache.catalina.core.StandardEngine[173] - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-20 08:35:12.006 [main] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring embedded WebApplicationContext
+2026-03-20 08:35:12.792 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-20 08:35:12.818 [main] INFO  com.example.trainDemo.TrainDemoApplication[56] - Started TrainDemoApplication in 3.009 seconds (process running for 3.548)
+2026-03-20 08:35:38.887 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-20 08:35:46.743 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource[110] - HikariPool-1 - Starting...
+2026-03-20 08:35:46.942 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool[565] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@273cd62b
+2026-03-20 08:35:46.946 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource[123] - HikariPool-1 - Start completed.
+2026-03-20 08:35:52.597 [http-nio-8080-exec-1] INFO  com.example.trainDemo.controller.OrderInfoController[39] - 当前登录用户ID: 1, 正在查询其订单...
+2026-03-20 08:36:55.954 [http-nio-8080-exec-2] INFO  com.example.trainDemo.controller.OrderInfoController[39] - 当前登录用户ID: 1, 正在查询其订单...
+2026-03-20 08:43:16.230 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[350] - HikariPool-1 - Shutdown initiated...
+2026-03-20 08:43:16.238 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[352] - HikariPool-1 - Shutdown completed.
+2026-03-20 08:43:19.438 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 12064 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-20 08:43:19.441 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-20 08:43:20.302 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-20 08:43:20.302 [main] INFO  org.apache.catalina.core.StandardService[173] - Starting service [Tomcat]
+2026-03-20 08:43:20.303 [main] INFO  org.apache.catalina.core.StandardEngine[173] - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-20 08:43:20.360 [main] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring embedded WebApplicationContext
+2026-03-20 08:43:20.935 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-20 08:43:20.963 [main] INFO  com.example.trainDemo.TrainDemoApplication[56] - Started TrainDemoApplication in 1.868 seconds (process running for 2.422)
+2026-03-20 08:43:30.609 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-20 08:43:59.805 [http-nio-8080-exec-4] INFO  com.zaxxer.hikari.HikariDataSource[110] - HikariPool-1 - Starting...
+2026-03-20 08:43:59.979 [http-nio-8080-exec-4] INFO  com.zaxxer.hikari.pool.HikariPool[565] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@15b56b91
+2026-03-20 08:43:59.981 [http-nio-8080-exec-4] INFO  com.zaxxer.hikari.HikariDataSource[123] - HikariPool-1 - Start completed.
+2026-03-20 08:44:43.500 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[350] - HikariPool-1 - Shutdown initiated...
+2026-03-20 08:44:43.506 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[352] - HikariPool-1 - Shutdown completed.
+2026-03-20 08:44:46.895 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 36516 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-20 08:44:46.898 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-20 08:44:47.765 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-20 08:44:47.767 [main] INFO  org.apache.catalina.core.StandardService[173] - Starting service [Tomcat]
+2026-03-20 08:44:47.767 [main] INFO  org.apache.catalina.core.StandardEngine[173] - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-20 08:44:47.827 [main] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring embedded WebApplicationContext
+2026-03-20 08:44:48.445 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-20 08:44:48.472 [main] INFO  com.example.trainDemo.TrainDemoApplication[56] - Started TrainDemoApplication in 1.915 seconds (process running for 2.454)
+2026-03-20 08:44:50.861 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-20 08:45:07.212 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource[110] - HikariPool-1 - Starting...
+2026-03-20 08:45:07.390 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool[565] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4a9db67f
+2026-03-20 08:45:07.393 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource[123] - HikariPool-1 - Start completed.
+2026-03-20 08:47:37.454 [http-nio-8080-exec-2] INFO  com.example.trainDemo.controller.OrderInfoController[39] - 当前登录用户ID: 1, 正在查询其订单...
+2026-03-20 08:47:59.317 [http-nio-8080-exec-3] INFO  com.example.trainDemo.controller.OrderInfoController[73] - 用户1申请退票，订单号：TRAIN_1773966950750
+2026-03-20 08:48:00.125 [http-nio-8080-exec-4] INFO  com.example.trainDemo.controller.OrderInfoController[39] - 当前登录用户ID: 1, 正在查询其订单...
+2026-03-20 08:52:19.444 [http-nio-8080-exec-3] INFO  com.example.trainDemo.controller.OrderInfoController[39] - 当前登录用户ID: 1, 正在查询其订单...
+2026-03-20 09:01:32.255 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[350] - HikariPool-1 - Shutdown initiated...
+2026-03-20 09:01:32.259 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[352] - HikariPool-1 - Shutdown completed.
+2026-03-20 09:03:30.686 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 45772 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-20 09:03:30.688 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-20 09:03:31.553 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-20 09:03:31.554 [main] INFO  org.apache.catalina.core.StandardService[173] - Starting service [Tomcat]
+2026-03-20 09:03:31.554 [main] INFO  org.apache.catalina.core.StandardEngine[173] - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-20 09:03:31.609 [main] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring embedded WebApplicationContext
+2026-03-20 09:03:32.240 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-20 09:03:32.269 [main] INFO  com.example.trainDemo.TrainDemoApplication[56] - Started TrainDemoApplication in 1.887 seconds (process running for 2.353)
+2026-03-20 09:03:32.365 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-20 09:03:48.566 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource[110] - HikariPool-1 - Starting...
+2026-03-20 09:03:48.718 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool[565] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@280687c8
+2026-03-20 09:03:48.720 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource[123] - HikariPool-1 - Start completed.
+2026-03-20 09:22:57.954 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[350] - HikariPool-1 - Shutdown initiated...
+2026-03-20 09:22:57.962 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[352] - HikariPool-1 - Shutdown completed.
+2026-03-20 09:23:04.545 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 21444 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-20 09:23:04.548 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-20 09:23:05.379 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-20 09:23:05.379 [main] INFO  org.apache.catalina.core.StandardService[173] - Starting service [Tomcat]
+2026-03-20 09:23:05.379 [main] INFO  org.apache.catalina.core.StandardEngine[173] - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-20 09:23:05.434 [main] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring embedded WebApplicationContext
+2026-03-20 09:23:06.033 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-20 09:23:06.057 [main] INFO  com.example.trainDemo.TrainDemoApplication[56] - Started TrainDemoApplication in 1.822 seconds (process running for 2.348)
+2026-03-20 09:23:09.714 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-20 09:23:11.020 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource[110] - HikariPool-1 - Starting...
+2026-03-20 09:23:11.201 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool[565] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7f6f205b
+2026-03-20 09:23:11.204 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource[123] - HikariPool-1 - Start completed.
+2026-03-20 09:24:45.032 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[350] - HikariPool-1 - Shutdown initiated...
+2026-03-20 09:24:45.037 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[352] - HikariPool-1 - Shutdown completed.
+2026-03-20 09:24:46.610 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 24580 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-20 09:24:46.611 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-20 09:24:47.408 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-20 09:24:47.409 [main] INFO  org.apache.catalina.core.StandardService[173] - Starting service [Tomcat]
+2026-03-20 09:24:47.409 [main] INFO  org.apache.catalina.core.StandardEngine[173] - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-20 09:24:47.460 [main] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring embedded WebApplicationContext
+2026-03-20 09:24:48.025 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-20 09:24:48.047 [main] INFO  com.example.trainDemo.TrainDemoApplication[56] - Started TrainDemoApplication in 1.739 seconds (process running for 2.184)
+2026-03-20 09:24:52.312 [http-nio-8080-exec-4] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-20 09:24:53.697 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource[110] - HikariPool-1 - Starting...
+2026-03-20 09:24:53.867 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool[565] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@76689c15
+2026-03-20 09:24:53.870 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource[123] - HikariPool-1 - Start completed.
+2026-03-20 09:29:33.104 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[350] - HikariPool-1 - Shutdown initiated...
+2026-03-20 09:29:33.111 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[352] - HikariPool-1 - Shutdown completed.
+2026-03-20 09:30:01.920 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 23948 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-20 09:30:01.922 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-20 09:30:02.877 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-20 09:30:02.878 [main] INFO  org.apache.catalina.core.StandardService[173] - Starting service [Tomcat]
+2026-03-20 09:30:02.878 [main] INFO  org.apache.catalina.core.StandardEngine[173] - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-20 09:30:02.944 [main] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring embedded WebApplicationContext
+2026-03-20 09:30:03.666 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-20 09:30:03.694 [main] INFO  com.example.trainDemo.TrainDemoApplication[56] - Started TrainDemoApplication in 2.153 seconds (process running for 2.717)
+2026-03-20 09:30:06.313 [http-nio-8080-exec-1] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-20 09:34:06.881 [http-nio-8080-exec-4] INFO  com.zaxxer.hikari.HikariDataSource[110] - HikariPool-1 - Starting...
+2026-03-20 09:34:07.129 [http-nio-8080-exec-4] INFO  com.zaxxer.hikari.pool.HikariPool[565] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6502c7b1
+2026-03-20 09:34:07.133 [http-nio-8080-exec-4] INFO  com.zaxxer.hikari.HikariDataSource[123] - HikariPool-1 - Start completed.
+2026-03-20 09:34:59.296 [http-nio-8080-exec-9] INFO  com.example.trainDemo.controller.OrderInfoController[39] - 当前登录用户ID: 1, 正在查询其订单...
+2026-03-20 09:36:15.942 [http-nio-8080-exec-7] INFO  com.example.trainDemo.controller.OrderInfoController[39] - 当前登录用户ID: 1, 正在查询其订单...
+2026-03-20 09:36:28.098 [http-nio-8080-exec-8] INFO  com.example.trainDemo.controller.OrderInfoController[71] - 用户1申请退票，订单号：TRAIN_1773970497379
+2026-03-20 09:36:29.218 [http-nio-8080-exec-9] INFO  com.example.trainDemo.controller.OrderInfoController[39] - 当前登录用户ID: 1, 正在查询其订单...
+2026-03-20 09:36:46.171 [http-nio-8080-exec-4] INFO  com.example.trainDemo.controller.OrderInfoController[39] - 当前登录用户ID: 1, 正在查询其订单...
+2026-03-20 09:36:51.361 [http-nio-8080-exec-10] INFO  com.example.trainDemo.controller.OrderInfoController[39] - 当前登录用户ID: 1, 正在查询其订单...
+2026-03-20 09:37:29.850 [http-nio-8080-exec-6] INFO  com.example.trainDemo.controller.OrderInfoController[39] - 当前登录用户ID: 1, 正在查询其订单...
+2026-03-20 10:18:26.441 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[350] - HikariPool-1 - Shutdown initiated...
+2026-03-20 10:18:26.443 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource[352] - HikariPool-1 - Shutdown completed.
+2026-03-20 10:58:04.350 [main] INFO  com.example.trainDemo.TrainDemoApplication[50] - Starting TrainDemoApplication using Java 21.0.6 with PID 23392 (D:\springboot\trainDemo\target\classes started by lenovo in D:\springboot\trainDemo)
+2026-03-20 10:58:04.351 [main] INFO  com.example.trainDemo.TrainDemoApplication[654] - No active profile set, falling back to 1 default profile: "default"
+2026-03-20 10:58:05.240 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-20 10:58:05.242 [main] INFO  org.apache.catalina.core.StandardService[173] - Starting service [Tomcat]
+2026-03-20 10:58:05.242 [main] INFO  org.apache.catalina.core.StandardEngine[173] - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-20 10:58:05.296 [main] INFO  o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/][173] - Initializing Spring embedded WebApplicationContext
+2026-03-20 10:58:05.936 [main] INFO  org.apache.coyote.http11.Http11NioProtocol[173] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-20 10:58:05.958 [main] INFO  com.example.trainDemo.TrainDemoApplication[56] - Started TrainDemoApplication in 1.954 seconds (process running for 2.496)

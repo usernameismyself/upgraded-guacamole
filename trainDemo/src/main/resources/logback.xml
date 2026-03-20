@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- scan:开启配置文件热加载，scanPeriod:每隔30秒检查一次配置变更 -->
+<configuration scan="true" scanPeriod="30 seconds" debug="false">
+    <!-- ========== 全局参数定义（复用+易维护） ========== -->
+    <!-- 日志根目录：开发环境用相对路径，生产环境建议改为绝对路径（如 /var/log/app） -->
+    <property name="LOG_BASE_DIR" value="./logs" />
+    <!-- 普通日志文件名称 -->
+    <property name="LOG_FILE_NAME" value="app" />
+    <!-- 错误日志文件名称 -->
+    <property name="ERROR_LOG_FILE_NAME" value="app-error" />
+
+    <!-- 通用日志格式（包含关键信息，便于排查） -->
+    <property name="COMMON_PATTERN" value="%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{60}[%line] - %msg%n" />
+    <!-- 开发环境控制台格式（带颜色，更易区分日志级别） -->
+    <property name="CONSOLE_PATTERN" value="%yellow(%d{yyyy-MM-dd HH:mm:ss.SSS}) [%thread] %highlight(%-5level) %cyan(%logger{60}[%line]) - %msg%n" />
+
+    <!-- ========== 1. 控制台输出 Appender（开发环境友好） ========== -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <charset>UTF-8</charset>
+            <!-- 生产环境可改为 COMMON_PATTERN（去掉颜色，减少输出开销） -->
+            <pattern>${CONSOLE_PATTERN}</pattern>
+        </encoder>
+        <!-- 控制台只输出 INFO 及以上（开发可改为 DEBUG，生产建议 INFO/WARN） -->
+        <filter class="ch.qos.logback.classic.filter.ThresholdFilter">
+            <level>INFO</level>
+        </filter>
+    </appender>
+
+    <!-- ========== 2. 普通日志文件 Appender（按时间+大小滚动） ========== -->
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <!-- 实时日志文件路径（始终指向最新日志） -->
+        <file>${LOG_BASE_DIR}/${LOG_FILE_NAME}.log</file>
+        <!-- 滚动策略：按天分割 + 单文件100MB，防止文件过大 -->
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <!-- 归档文件命名：app-2026-02-08.0.log（超出100MB自动加序号） -->
+            <fileNamePattern>${LOG_BASE_DIR}/${LOG_FILE_NAME}-%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+            <maxFileSize>100MB</maxFileSize>    <!-- 单个文件最大100MB -->
+            <maxHistory>90</maxHistory>         <!-- 保留90天日志（可按需求调整） -->
+            <totalSizeCap>50GB</totalSizeCap>   <!-- 日志总大小上限，超出自动删除旧文件 -->
+            <cleanHistoryOnStart>true</cleanHistoryOnStart> <!-- 启动时清理过期日志 -->
+        </rollingPolicy>
+        <encoder>
+            <charset>UTF-8</charset>
+            <pattern>${COMMON_PATTERN}</pattern>
+        </encoder>
+        <!-- 输出 DEBUG 及以上级别（生产可改为 INFO） -->
+        <filter class="ch.qos.logback.classic.filter.ThresholdFilter">
+            <level>DEBUG</level>
+        </filter>
+    </appender>
+
+    <!-- ========== 3. 错误日志单独输出 Appender（便于快速定位问题） ========== -->
+    <appender name="ERROR_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${LOG_BASE_DIR}/${ERROR_LOG_FILE_NAME}.log</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <fileNamePattern>${LOG_BASE_DIR}/${ERROR_LOG_FILE_NAME}-%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+            <maxFileSize>50MB</maxFileSize>     <!-- 错误日志单文件50MB即可 -->
+            <maxHistory>180</maxHistory>        <!-- 错误日志保留更久（180天） -->
+            <totalSizeCap>20GB</totalSizeCap>
+        </rollingPolicy>
+        <encoder>
+            <charset>UTF-8</charset>
+            <pattern>${COMMON_PATTERN}</pattern>
+        </encoder>
+        <!-- 只输出 ERROR 级别日志 -->
+        <filter class="ch.qos.logback.classic.filter.LevelFilter">
+            <level>ERROR</level>
+            <onMatch>ACCEPT</onMatch>  <!-- 匹配ERROR级别则接受 -->
+            <onMismatch>DENY</onMismatch> <!-- 不匹配则拒绝 -->
+        </filter>
+    </appender>
+
+    <!-- ========== 4. 异步输出 Appender（核心优化：避免日志阻塞业务） ========== -->
+    <!-- 普通日志异步输出 -->
+    <appender name="ASYNC_FILE" class="ch.qos.logback.classic.AsyncAppender">
+        <appender-ref ref="FILE" />
+        <queueSize>1024</queueSize>            <!-- 异步队列大小 -->
+        <discardingThreshold>0</discardingThreshold> <!-- 不丢弃日志（生产可设为5） -->
+        <neverBlock>false</neverBlock>         <!-- 队列满时阻塞，避免丢失关键日志 -->
+    </appender>
+    <!-- 错误日志异步输出 -->
+    <appender name="ASYNC_ERROR_FILE" class="ch.qos.logback.classic.AsyncAppender">
+        <appender-ref ref="ERROR_FILE" />
+        <queueSize>512</queueSize>
+        <discardingThreshold>0</discardingThreshold> <!-- 错误日志绝不丢弃 -->
+    </appender>
+
+    <!-- ========== 5. 精细化日志级别控制 ========== -->
+    <!-- 1. 第三方框架日志控制（降低冗余，如Spring、MyBatis） -->
+    <logger name="org.springframework" level="WARN" additivity="false">
+        <appender-ref ref="CONSOLE" />
+        <appender-ref ref="ASYNC_FILE" />
+    </logger>
+    <logger name="com.baomidou.mybatisplus" level="INFO" additivity="false">
+        <appender-ref ref="CONSOLE" />
+        <appender-ref ref="ASYNC_FILE" />
+    </logger>
+
+    <!-- 2. 自定义业务包日志控制（开发时设为DEBUG，生产改为INFO） -->
+    <logger name="com.example.business" level="DEBUG" additivity="false">
+        <appender-ref ref="CONSOLE" />
+        <appender-ref ref="ASYNC_FILE" />
+        <appender-ref ref="ASYNC_ERROR_FILE" />
+    </logger>
+
+    <!-- ========== 6. 根日志配置（全局默认） ========== -->
+    <root level="info">
+        <appender-ref ref="CONSOLE" />        <!-- 控制台输出 -->
+        <appender-ref ref="ASYNC_FILE" />     <!-- 普通日志异步文件输出 -->
+        <appender-ref ref="ASYNC_ERROR_FILE" /> <!-- 错误日志异步文件输出 -->
+    </root>
+</configuration>

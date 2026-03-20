@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>车次列表 - 火车票系统</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+    <script src="https://cdn.bootcdn.net/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <style>
+        .container {
+            margin-top: 30px;
+            width: 90%;
+        }
+        table {
+            margin-top: 20px;
+        }
+        th {
+            text-align: center;
+            background-color: #f8f8f8;
+        }
+        td {
+            text-align: center;
+        }
+        .btn {
+            margin: 0 2px;
+        }
+        .text-center{
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <div class="row" style="margin-bottom: 10px;">
+        <div class="col-md-8">
+            <h2 class="text-center">🚄 火车票车次列表</h2>
+        </div>
+        <div class="col-md-4 text-right">
+            <a href="/page/myOrder" class="btn btn-success">我的订单</a>
+            <button id="logoutBtn" class="btn btn-danger">退出登录</button>
+        </div>
+    </div>
+    <hr>
+
+    <!-- 查询表单 -->
+    <div class="search-form mb-4 p-3 bg-light rounded">
+        <h4>车次查询</h4>
+        <form id="searchForm" class="form-inline">
+            <div class="form-group mr-3">
+                <label for="startStation">出发站</label>
+                <input type="text" id="startStation" name="startStation" class="form-control ml-2">
+            </div>
+            <div class="form-group mr-3">
+                <label for="endStation">到达站</label>
+                <input type="text" id="endStation" name="endStation" class="form-control ml-2">
+            </div>
+            <button type="button" onclick="searchTrains()" class="btn btn-primary">查询</button>
+            <button type="button" onclick="resetForm()" class="btn btn-default ml-2">重置</button>
+        </form>
+    </div>
+
+    <table class="table table-bordered table-hover">
+        <thead>
+        <tr>
+            <th>车次编号</th>
+            <th>出发站</th>
+            <th>到达站</th>
+            <th>出发时间</th>
+            <th>到达时间</th>
+            <th>剩余票数</th>
+            <th>操作</th>
+        </tr>
+        </thead>
+        <tbody id="trainTableBody">
+        </tbody>
+    </table>
+</div>
+
+<script>
+
+    $(function() {
+
+        loadAllTrains();
+
+
+        $("#logoutBtn").click(function() {
+            $.ajax({
+                url: "/user/logout",
+                type: "GET",
+                success: function(res) {
+                    alert(res.msg);
+                    window.location.href = "/page/login";
+                },
+                error: function() {
+                    alert("退出登录失败！请刷新重试");
+                }
+            });
+        });
+    });
+
+
+    function loadAllTrains() {
+
+        $("#trainTableBody").html('<tr><td colspan="7" class="text-center">加载中...</td></tr>');
+
+
+        $.ajax({
+            url: "/train/list",
+            type: "GET",
+            dataType: "json",
+            success: function(res) {
+                $("#trainTableBody").empty();
+                var trainList = res.data || [];
+
+
+                if (trainList.length === 0) {
+                    $("#trainTableBody").html('<tr><td colspan="7" class="text-center">暂无车次数据</td></tr>');
+                    return;
+                }
+
+                renderTrainList(trainList);
+            },
+            error: function(xhr, status, error) {
+                console.error("数据加载失败：", status, error);
+                $("#trainTableBody").html('<tr><td colspan="7" class="text-center text-danger">加载失败，请刷新重试</td></tr>');
+            }
+        });
+    }
+
+    function searchTrains() {
+        // 获取表单参数
+        var startStation = $("#startStation").val().trim();
+        var endStation = $("#endStation").val().trim();
+
+        // 构建查询URL
+        var url = "/train/search?_t=" + new Date().getTime();
+        var params = {};
+        if (startStation) params.startStation = startStation;
+        if (endStation) params.endStation = endStation;
+
+        // 显示加载状态
+        $("#trainTableBody").html('<tr><td colspan="7" class="text-center">查询中...</td></tr>');
+
+        // 发送AJAX请求
+        $.get(url, params, function(res) {
+            if (res.code === 1) {
+                renderTrainList(res.data);
+            } else {
+                alert("查询失败：" + res.msg);
+                loadAllTrains();
+            }
+        }).fail(function() {
+            alert("网络错误，查询失败");
+            loadAllTrains();
+        });
+    }
+
+    function resetForm() {
+        $("#searchForm")[0].reset();
+        // 重置后加载全部车次
+        loadAllTrains();
+    }
+
+    function renderTrainList(trainList) {
+        var html = "";
+        if (trainList && trainList.length > 0) {
+            $.each(trainList, function(index, train) {
+                var startTime = train.startTime ? (train.startTime.includes("T") ? train.startTime.replace("T", " ") : train.startTime) : "未知";
+                var endTime = train.endTime ? (train.endTime.includes("T") ? train.endTime.replace("T", " ") : train.endTime) : "未知";
+
+                html += `<tr>
+                    <td>${train.trainNo || '未知车次'}</td>
+                    <td>${train.startStation || '未知'}</td>
+                    <td>${train.endStation || '未知'}</td>
+                    <td>${startTime}</td>
+                    <td>${endTime}</td>
+                    <td>${train.surplusTicket || 0}</td>
+                    <td>
+                        <button class="btn btn-info btn-sm detail-btn" data-trainno="${train.trainNo}">查看详情</button>
+                        <button class="btn btn-primary btn-sm buy-btn"
+                                data-trainno="${train.trainNo}"
+                                data-trainid="${train.id}"
+                                data-remain="${train.surplusTicket || 0}">购票</button>
+                    </td>
+                </tr>`;
+            });
+        } else {
+            html = '<tr><td colspan="7" class="text-center text-muted">未找到符合条件的车次</td></tr>';
+        }
+        $("#trainTableBody").html(html);
+        bindButtonEvents();
+    }
+
+    function bindButtonEvents() {
+
+        $(".detail-btn").click(function() {
+            var trainNo = $(this).data("trainno");
+            $.ajax({
+                url: "/train/detail",
+                type: "GET",
+                data: { trainNo: trainNo },
+                dataType: "json",
+                success: function(res) {
+                    if (res.code === 1 && res.data) {
+                        var train = res.data;
+                        var detailStartTime = train.startTime ? (train.startTime.includes("T") ? train.startTime.replace("T", " ") : train.startTime) : "未知";
+                        var detailEndTime = train.endTime ? (train.endTime.includes("T") ? train.endTime.replace("T", " ") : train.endTime) : "未知";
+
+
+                        var detailMsg = `
+车次编号：${train.trainNo || '未知'}
+出发站：${train.startStation || '未知'}
+到达站：${train.endStation || '未知'}
+出发时间：${detailStartTime}
+到达时间：${detailEndTime}
+剩余票数：${train.surplusTicket || 0}
+                        `;
+                        alert("车次详情：\n" + detailMsg);
+                    } else {
+                        alert(res.msg || "未找到该车次信息");
+                    }
+                },
+                error: function() {
+                    alert("查询详情失败，请重试");
+                }
+            });
+        });
+
+
+        $(".buy-btn").click(function() {
+            var trainNo = $(this).data("trainno");
+            var trainId = $(this).data("trainid");
+            var remain = parseInt($(this).data("remain"));
+            var currentUserId = null;
+
+
+            if (remain <= 0) {
+                alert("该车次暂无余票，无法购票！");
+                return;
+            }
+
+
+            var num = prompt(`请输入购票数量（剩余${remain}张）：`, 1);
+            if (!num || isNaN(num) || num <= 0 || num > remain) {
+                alert(`请输入1-${remain}之间的有效数字！`);
+                return;
+            }
+
+
+            $.ajax({
+                url: "/user/currentUserId",
+                type: "GET",
+                async: false,
+                dataType: "json",
+                success: function(res) {
+                    if (res.code === 0) {
+                        alert("请先登录！");
+                        window.location.href = "/page/login";
+                    } else {
+                        currentUserId = res.data;
+                    }
+                },
+                error: function() {
+                    alert("获取登录信息失败，请刷新重试！");
+                    window.location.href = "/page/login";
+                }
+            });
+
+            $.ajax({
+                url: "/trainStock/buy",
+                type: "POST",
+                data: {
+                    id: trainId,
+                    num: parseInt(num),
+                    userId: currentUserId
+                },
+                success: function(res) {
+                    alert(res.msg);
+
+                    loadAllTrains();
+                },
+                error: function(xhr, status, error) {
+                    console.error("购票失败：", xhr.responseText);
+                    alert("购票失败：" + (xhr.responseText || "请检查参数或接口"));
+                }
+            });
+        });
+    }
+</script>
+</body>
+</html>
